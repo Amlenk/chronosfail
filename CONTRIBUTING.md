@@ -36,7 +36,7 @@ By participating, you agree to abide by its terms. Be respectful, constructive, 
 
 ```bash
 # 1. Fork and clone
-git clone https://github.com/your-username/chronosfail.git
+git clone https://github.com/Amlenk/chronosfail.git
 cd chronosfail
 
 # 2. Create a virtual environment
